@@ -3,7 +3,7 @@ POST        /api/auth/register
 POST        /api/auth/login
 POST        /api/auth/logout
 GET         /api/auth/me
-POST        /api/auth/ouath/callback
+POST        /api/auth/oauth/callback
 
 # Users
 POST        /api/users/me
