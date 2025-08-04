@@ -1,0 +1,8 @@
+Simple flask task tracker
+
+1. Get, add, update and delete tasks.
+2. Get, add, update and delete categories of tasks.
+3. User system.
+
+Stack:
+    Flask, Flask-WTForms, Bootstrap, Pg4 + SQLAlchemy + Alembic, REST API
